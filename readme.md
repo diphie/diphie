@@ -10,7 +10,7 @@
 
 Hey! I'm Arthur, an engineering enthusiast from Belgium. I enjoy turning ideas into working projects, especially when they combine mechanical engineering, robotics and software.
 
-## :tools: Projects I've been working on
+## Projects I've been working on
 
 <table>
   <tr>
